@@ -22,6 +22,7 @@ import GitLabTag from "~/atoms/tags/gitlabTag";
 import AsanaTag from "~/atoms/tags/asanaTag";
 import JiraTag from "~/atoms/tags/jiraTag";
 import BacklogTag from "~/atoms/tags/backlogTag";
+import MuleSoftTag from "~/atoms/tags/muleSoftTag";
 
 export interface DevEnvTagsProps {
     python?: boolean;
@@ -48,6 +49,7 @@ export interface DevEnvTagsProps {
     asana?: boolean;
     jira?: boolean;
     backlog?: boolean;
+    mulesoft?: boolean;
 }
 
 export default function DevEnvTags({
@@ -75,6 +77,7 @@ export default function DevEnvTags({
     asana = false,
     jira = false,
     backlog = false,
+    mulesoft = false,
 }: DevEnvTagsProps) {
     return (
         <>
@@ -103,6 +106,7 @@ export default function DevEnvTags({
                 {asana ? <AsanaTag className="mr-3 mb-2" /> : null}
                 {jira ? <JiraTag className="mr-3 mb-2" /> : null}
                 {backlog ? <BacklogTag className="mr-3 mb-2" /> : null}
+                {mulesoft ? <MuleSoftTag className="mr-3 mb-2" /> : null}
             </div>
         </>
     );

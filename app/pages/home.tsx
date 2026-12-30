@@ -20,6 +20,22 @@ export default function Home() {
 
                     <div className="flex flex-wrap -m-4">
                         <Achievement
+                            imgsrc="/achievement/airline.jpg"
+                            summary="大手航空会社システムの障害対応/変更管理、エンハンス開発"
+                            term={{ from: "2025/12" }}
+                            devEnv={{
+                                html: true,
+                                css: true,
+                                javascript: true,
+                                typescript: true,
+                                angular: true,
+                                aws: true,
+                                github: true,
+                                backlog: true,
+                                mulesoft: true,
+                            }}
+                        />
+                        <Achievement
                             imgsrc="/achievement/cosmetics.jpg"
                             summary="某系商品会社向け顧客管理システム開発"
                             term={{ from: "2025/08", to: "2025/11" }}

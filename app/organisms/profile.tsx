@@ -14,12 +14,20 @@ export default function Profile() {
                 <ul className="flex flex-row space-x-4 mt-4 mx-auto w-16">
                     <li>
                         <a href="https://lin.ee/E9PQN3IZ">
-                            <img src="/sns/line_app_icon.png" alt="友だち追加" width="24" />
+                            <img
+                                src="/sns/line_app_icon.png"
+                                alt="友だち追加"
+                                width="24"
+                            />
                         </a>
                     </li>
                     <li>
                         <a href="https://www.linkedin.com/in/kei-soga-127362200">
-                            <img src="/sns/linkedin-icon.svg" alt="友だち追加" width="24" />
+                            <img
+                                src="/sns/linkedin-icon.svg"
+                                alt="友だち追加"
+                                width="24"
+                            />
                         </a>
                     </li>
                 </ul>
@@ -27,7 +35,19 @@ export default function Profile() {
             <div className="md:w-5/6 md:px-12">
                 <h2 className="text-xl font-semibold text-indigo-800 mb-4">自己紹介</h2>
                 <p className="mb-6">
-                    RPA（UiPath）開発に1年以上、フロントエンドとバックエンドの開発に4年以上携わってきました。
+                    Webサービスの開発を得意とするエンジニアです。
+                    <br />
+                    フロントエンド・バックエンド開発に5年以上携わり、UiPath（RPA）やMuleSoft（システム連携）の開発経験も1年以上あります。
+                    <br />
+                    <br />
+                    得意な技術
+                    <ul className="list-disc pl-5 marker:text-indigo-800 marker:font-bold">
+                        <li>フロントエンド：React、Vue、TypeScript</li>
+                        <li>バックエンド：Python</li>
+                        <li>自動化・連携：UiPath、MuleSoft</li>
+                    </ul>
+                    <br />
+                    フルタイム・副業のご相談をお受けしています。〔稼働時間：月160時間、リモート可〕
                 </p>
                 <h2 className="text-xl font-semibold text-indigo-800 mb-4">スキル</h2>
                 <div className="flex flex-wrap gap-2 mb-6">
@@ -69,6 +89,7 @@ export default function Profile() {
                     <TextChip text="Firebase" />
 
                     <TextChip text="UiPath" />
+                    <TextChip text="MuleSoft" />
                     <TextChip text="VBA" />
                     <TextChip text="PowerShell" />
                     <TextChip text="Bash" />
